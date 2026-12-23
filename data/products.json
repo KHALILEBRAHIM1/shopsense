@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "title": "Wireless Mouse",
+        "category": "Electronics",
+        "price": 18.50,
+        "currency": "USD"
+    },
+    {
+        "id": 2,
+        "title": "USB-C Cable",
+        "category": "Electronics",
+        "price": 9.99,
+        "currency": "USD"
+    },
+    {
+        "id": 3,
+        "title": "Notebook",
+        "category": "Stationery",
+        "price": 3.75,
+        "currency": "USD"
+    },
+    {
+        "id": 4,
+        "title": "Desk Lamp",
+        "category": "Home",
+        "price": 24.00,
+        "currency": "USD"
+    },
+    {
+        "id": 5,
+        "title": "Keyboard",
+        "category": "Electronics",
+        "price": 32.00,
+        "currency": "USD"
+    }
+]

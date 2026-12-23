@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "title": "Laptop",
+        "category": "Electronics",
+        "price": 750.0,
+        "quantity": 5,
+        "rating": 4.5
+    },
+    {
+        "id": 2,
+        "title": "Phone",
+        "category": "Electronics",
+        "price": 400.0,
+        "quantity": 10,
+        "rating": 4.2
+    },
+    {
+        "id": 3,
+        "title": "Notebook",
+        "category": "Stationery",
+        "price": 5.0,
+        "quantity": 20,
+        "rating": 4.0
+    },
+    {
+        "id": 1,
+        "title": "Laptop",
+        "category": "Electronics",
+        "price": 750.0,
+        "quantity": 5,
+        "rating": 4.5
+    }
+]
